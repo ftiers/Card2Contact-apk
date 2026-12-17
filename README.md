@@ -8,15 +8,19 @@ Développé par **Evolys**.
 
 ## Téléchargement (APK Android officiel)
 
-- **Dernière version (v1.3.0)** : [**Télécharger Card2Contact-v1.3.0.apk**](https://github.com/ftiers/Card2Contact-apk/releases/download/v1.3.0/Card2Contact-v1.3.0.apk)
+- **Dernière version (v1.3.1)** : [**Télécharger Card2Contact-v1.3.1.apk**](https://github.com/ftiers/Card2Contact-apk/releases/download/v1.3.1/Card2Contact-v1.3.1.apk)
 - **Page des versions** : [Toutes les releases](https://github.com/ftiers/Card2Contact-apk/releases/latest)
 
 ### Installation sur Android (8.0+)
-1. Téléchargez `Card2Contact-v1.3.0.apk` sur votre smartphone Android.
+1. Téléchargez `Card2Contact-v1.3.1.apk` sur votre smartphone Android.
 2. Ouvrez le fichier sur le téléphone et autorisez l'installation depuis cette source si Android le demande.
 3. Au premier lancement, accordez les permissions **Appareil photo** et **Contacts**.
 
 ---
+
+## Nouveautés v1.3.1
+
+- **Cartographie des sociétés & interlocuteurs** : regroupement automatique des personnes d'une même société (nom normalisé + domaine e-mail/web pro), vue **Organigramme** par service/niveau (*Direction*, *Management*, *Équipe*) et vue **Liste**, filtre *Même société 2+* et export CSV/vCard par société.
 
 ## Nouveautés v1.3.0
 
@@ -64,6 +68,7 @@ Développé par **Evolys**.
 
 ## Historique des versions
 
+- **v1.3.1 (17/12/2026)** : Cartographie des sociétés & interlocuteurs (organigramme par service/niveau, regroupement par nom + domaine pro, export par société).
 - **v1.3.0 (17/12/2026)** : Scanner QR en direct, pré-analyse Mode Salon, mémo vocal 🎙️, raccourcis Android, partage vers l'app, redressement de perspective 4 coins, filtres & suivi de relance (Email / WhatsApp / SMS) + modèles personnalisables.
 - **v1.2.5 (17/12/2026)** : Caméra Rafale « Mode Salon » (1 ou 2 faces), répertoire local téléphone ou Google Contacts, vérification auto des mises à jour au démarrage (via DownloadManager), sauvegarde Cloud de « Ma vCard » & Mode Sombre (Système par défaut).
 - **v1.2.4 (17/12/2026)** : Ma carte de visite (saisie ou import depuis le répertoire), QR Code vCard 3.0 en surimpression sans interrompre le Mode Salon & partage natif Android (`.vcf` / `.png`).
