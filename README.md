@@ -20,8 +20,9 @@ Développé par **Evolys**.
 
 ## Nouveautés v1.2.5
 
+- **Mode Rafale « Salon »** : nouveau viseur photo continu pour enchaîner les cartes à la volée (1 face Recto ou 2 faces Recto + Verso) sans quitter l'appareil photo, puis analyser la file d'attente au calme.
 - **Enregistrement dans le répertoire local du téléphone** : choisissez librement d'enregistrer vos contacts scannés dans un compte Google Contacts **ou directement dans le répertoire local du téléphone** (`Répertoire local (Téléphone)`), avec détection et fusion des doublons locaux (`Compléter` / `Remplacer`).
-- **Recherche et téléchargement des mises à jour** : vérifiez la disponibilité d'une nouvelle version depuis *Paramètres* ou *À propos*, téléchargez l'APK avec barre de progression et lancez l'installation directement.
+- **Recherche et téléchargement des mises à jour** : vérification automatique au démarrage (et à la demande depuis *Paramètres* ou *À propos*) de la disponibilité d'une nouvelle version ou d'un nouveau build, avec téléchargement via le gestionnaire système Android (*Téléchargements*).
 - **Sauvegarde Cloud de « Ma vCard »** : lorsque l'option *Sauvegarde Cloud Evolys* est activée, votre propre carte de visite (`Ma vCard` + photo) est également sauvegardée et restaurée automatiquement.
 - **Mode Sombre (Système par défaut)** : adaptation automatique au thème sombre ou clair du téléphone, avec choix manuel (*Système*, *Clair*, *Sombre*) dans *Paramètres*.
 
@@ -54,7 +55,7 @@ Développé par **Evolys**.
 
 ## Historique des versions
 
-- **v1.2.5 (17/12/2026)** : Enregistrement au choix dans le répertoire local du téléphone ou Google Contacts, recherche/téléchargement des mises à jour, sauvegarde Cloud de « Ma vCard » & Mode Sombre (Système par défaut).
+- **v1.2.5 (17/12/2026)** : Caméra Rafale « Mode Salon » (1 ou 2 faces), répertoire local téléphone ou Google Contacts, vérification auto des mises à jour au démarrage (via DownloadManager), sauvegarde Cloud de « Ma vCard » & Mode Sombre (Système par défaut).
 - **v1.2.4 (17/12/2026)** : Ma carte de visite (saisie ou import depuis le répertoire), QR Code vCard 3.0 en surimpression sans interrompre le Mode Salon & partage natif Android (`.vcf` / `.png`).
 - **v1.2.3 (16/12/2026)** : Sauvegarde Cloud Evolys gratuite (opt-in CGU), restauration multi-appareils & suppression RGPD.
 - **v1.2.2 (16/12/2026)** : Écran « À propos & Manuel d'utilisation », infos développeur Evolys, date et changelog.
