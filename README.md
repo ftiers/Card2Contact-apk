@@ -18,9 +18,29 @@ Développé par **Evolys**.
 
 ---
 
+## Installation directe sur Apple iPhone (iOS 16+) — Sans App Store
+
+Card2Contact existe également en **application native iOS (SwiftUI)**. Pour l'installer directement sur iPhone sans passer par l'Apple App Store :
+
+1. **Prérequis sur l'iPhone (iOS 16 / 17 / 18)** :
+   - Activez le **Mode développeur** : **Réglages → Confidentialité et sécurité → Mode développeur → Activer → Redémarrer**.
+   - Après installation, approuvez le certificat : **Réglages → Général → VPN et gestion de l'appareil → Faire confiance**.
+2. **Méthode 1 — Sans Mac (Windows, macOS ou Linux) avec Sideloadly** *(gratuit)* :
+   - Installez **[Sideloadly](https://sideloadly.io/)**, branchez l'iPhone en USB, glissez `Card2Contact-iOS-v1.3.1-unsigned.ipa`, saisissez votre Apple ID et cliquez sur **Start**.
+   - *Validité : 7 jours avec un Apple ID gratuit (renouvelable automatiquement en Wi-Fi par Sideloadly) ou 1 an avec un compte Apple Developer.*
+3. **Méthode 2 — Renouvellement autonome sur l'iPhone** :
+   - Utilisez **[SideStore](https://sidestore.io/)** ou **[AltStore](https://altstore.io/)** pour installer l'`.ipa` depuis l'app *Fichiers* et renouveler la signature en Wi-Fi.
+4. **Méthode 3 — Depuis un Mac avec Xcode** :
+   - Ouvrez `Card2Contact.xcodeproj` dans Xcode, sélectionnez votre *Personal Team* (0 €) ou équipe Apple Developer dans *Signing & Capabilities* et cliquez sur **▶ Run**.
+5. **Méthode 4 — Déploiement interne d'entreprise (Ad Hoc, 1 an)** :
+   - Avec un compte Apple Developer (99 $/an), signez un `.ipa` **Ad Hoc** valable **1 an** pour jusqu'à 100 iPhones sans revue App Store.
+
+---
+
 ## Nouveautés v1.3.1
 
 - **Cartographie des sociétés & interlocuteurs** : regroupement automatique des personnes d'une même société (nom normalisé + domaine e-mail/web pro), vue **Organigramme** par service/niveau (*Direction*, *Management*, *Équipe*) et vue **Liste**, filtre *Même société 2+* et export CSV/vCard par société.
+- **Découverte & Aide RGPD (build 15)** : lien de découverte *« testez l'outil »* vers Card2Contact dans les messages de suivi (Email, WhatsApp, SMS) et bouton d'information `(i)` sur *Traitement d'image & Suivi RGPD*.
 
 ## Nouveautés v1.3.0
 
