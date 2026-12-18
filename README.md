@@ -8,7 +8,8 @@ Développé par **Evolys**.
 
 ## Téléchargement (APK Android officiel)
 
-- **Dernière version (v1.3.1)** : [**Télécharger Card2Contact-v1.3.1.apk**](https://github.com/ftiers/Card2Contact-apk/releases/download/v1.3.1/Card2Contact-v1.3.1.apk)
+- **Dernière version Android (v1.3.1)** : [**Télécharger Card2Contact-v1.3.1.apk**](https://github.com/ftiers/Card2Contact-apk/releases/download/v1.3.1/Card2Contact-v1.3.1.apk)
+- **Dernière version iPhone (v1.3.1 — iOS 16+)** : [**Télécharger Card2Contact-v1.3.1.ipa**](https://github.com/ftiers/Card2Contact-apk/releases/download/v1.3.1/Card2Contact-v1.3.1.ipa)
 - **Page des versions** : [Toutes les releases](https://github.com/ftiers/Card2Contact-apk/releases/latest)
 
 ### Installation sur Android (8.0+)
@@ -26,7 +27,7 @@ Card2Contact existe également en **application native iOS (SwiftUI)**. Pour l'i
    - Activez le **Mode développeur** : **Réglages → Confidentialité et sécurité → Mode développeur → Activer → Redémarrer**.
    - Après installation, approuvez le certificat : **Réglages → Général → VPN et gestion de l'appareil → Faire confiance**.
 2. **Méthode 1 — Sans Mac (Windows, macOS ou Linux) avec Sideloadly** *(gratuit)* :
-   - Installez **[Sideloadly](https://sideloadly.io/)**, branchez l'iPhone en USB, glissez `Card2Contact-iOS-v1.3.1-unsigned.ipa`, saisissez votre Apple ID et cliquez sur **Start**.
+   - Installez **[Sideloadly](https://sideloadly.io/)**, branchez l'iPhone en USB, glissez `Card2Contact-v1.3.1.ipa`, saisissez votre Apple ID et cliquez sur **Start**.
    - *Validité : 7 jours avec un Apple ID gratuit (renouvelable automatiquement en Wi-Fi par Sideloadly) ou 1 an avec un compte Apple Developer.*
 3. **Méthode 2 — Renouvellement autonome sur l'iPhone** :
    - Utilisez **[SideStore](https://sidestore.io/)** ou **[AltStore](https://altstore.io/)** pour installer l'`.ipa` depuis l'app *Fichiers* et renouveler la signature en Wi-Fi.
