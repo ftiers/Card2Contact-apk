@@ -1,5 +1,7 @@
 # Card2Contact — Scanner de cartes de visite vers Google Contacts ou répertoire local
 
+<p align="center"><img src="assets/img/logo-card2contact.png" alt="Logo Card2Contact" width="128" height="128"></p>
+
 Application Android native permettant de photographier une carte de visite (**Recto** ou **Recto-Verso**), d'en extraire automatiquement les coordonnées et le **logo de l'entreprise** (utilisé comme avatar du contact), puis d'enregistrer la fiche directement dans le compte **Google Contacts** de votre choix ou dans le **répertoire local du téléphone**.
 
 Développé par **Evolys**.
