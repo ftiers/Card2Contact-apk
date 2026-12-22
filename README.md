@@ -26,6 +26,8 @@ Le code source natif SwiftUI est disponible dans [`./ios/`](./ios/) (avec script
 ---
 
 ## Nouveautés v1.3.1
+- **Ergonomie photo & recadrage automatique de l'encadré** : bouton déclencheur relevé pour un accès plus confortable sur grand écran, et recadrage automatique conservant uniquement la carte dans l'encadré.
+- **Import de contacts Outlook, LinkedIn & vCard (`.csv` / `.vcf`)** : importez vos exports Outlook, Google ou LinkedIn (`Connections.csv`) avec choix **Tout sélectionner** ou **sélection manuelle**, vers l'historique ou le répertoire.
 - **iPhone / iOS (Web App Beta)** : Version installable en 1 clic sans App Store ni câble USB via [www.evolys-co.fr/card2contact/app/](https://www.evolys-co.fr/card2contact/app/) (*Partager → Sur l'écran d'accueil*).
 - **Lien LinkedIn validé** : Possibilité de rechercher, valider et ajouter un lien LinkedIn au contact avant l'enregistrement, avec sauvegarde dans le répertoire local, vCard et Cloud Evolys.
 - **Cartographie des sociétés & interlocuteurs** : regroupement automatique des personnes d'une même société (nom normalisé + domaine e-mail/web pro), vue **Organigramme** par service/niveau (*Direction*, *Management*, *Équipe*) et vue **Liste**, filtre *Même société 2+* et export CSV/vCard par société.
